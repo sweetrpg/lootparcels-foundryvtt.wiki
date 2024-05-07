@@ -1,5 +1,3 @@
-# How to Create a Parcel
-
 1. Create a Journal entry and page
 2. At the top of the page, on a line by itself, enter:
 ```
@@ -12,7 +10,7 @@ $armor @UUID[...]{Leather jerkin} q=4
 ```
 4. Drag the journal page onto an actor to give them the loot!
 
-## Example
+# Example
 
 ```
 $parcel
