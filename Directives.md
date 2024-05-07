@@ -1,5 +1,3 @@
-# Directives
-
 Directives are the first part of each line in a parcel, indicating what type of item is in the parcel.
 A directive begins with a `$` (you know, for loot).
 
@@ -35,7 +33,7 @@ has a quantity of the item, you just want the quantity to increase) as opposed t
 sheet. For some systems, this is the difference between using `$item` and `$consumable`. And some systems do not support
 `$ammo`, so you probably want to use `$consumable` instead.
 
-## Modifiers
+# Modifiers
 
 Parcel items can also include zero or more optional modifiers, in the form of key/value pairs separated by an
 equal sign (`=`), for example, `q=3`. The currently supported modifiers are described below.
