@@ -1,6 +1,6 @@
 
-* Advanced 5E (Level Up) [pending]
-* Black Flag Roleplaying [pending]
+* Advanced 5E (Level Up)
+* Black Flag Roleplaying
 * Cypher System
 * Dungeons & Dragons, 5th edition
 * Genesys
